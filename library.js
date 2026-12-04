@@ -4,16 +4,16 @@ const movieSearch = document.getElementById("movie-search");
 const libraryCount = document.getElementById("library-count");
 
 const moviePosters = {
-    "The Devil Wears Prada": "assets/posters/the-devil-wears-prada.jpg",
-    "Mean Girls": "assets/posters/mean-girls.jpg",
-    "Legally Blonde": "assets/posters/legally-blonde.jpg",
-    "Dead Poets Society": "assets/posters/dead-poets-society.jpg",
-    "Merah Putih: One for All": "assets/posters/merah-putih-one-for-all.jpg",
-    "Sore": "assets/posters/sore.jpg",
-    "Dilan": "assets/posters/dilan.jpg",
-    "Jatuh Cinta Seperti di Film-Film": "assets/posters/jatuh-cinta-seperti-di-film-film.jpg",
-    "Laut Bercerita": "assets/posters/laut-bercerita.jpg",
-    "Ada Apa dengan Cinta?": "assets/posters/ada-apa-dengan-cinta.jpg"
+    "The Devil Wears Prada": "the-devil-wears-prada.jpg",
+    "Mean Girls": "mean-girls.jpg",
+    "Legally Blonde": "legally-blonde.jpg",
+    "Dead Poets Society": "dead-poets-society.jpg",
+    "Merah Putih: One for All": "merah-putih-one-for-all.jpg",
+    "Sore": "sore.jpg",
+    "Dilan": "dilan.jpg",
+    "Jatuh Cinta Seperti di Film-Film": "jatuh-cinta-seperti-di-film-film.jpg",
+    "Laut Bercerita": "laut-bercerita.jpg",
+    "Ada Apa dengan Cinta?": "ada-apa-dengan-cinta.jpg"
 };
 
 function showMovies(keyword) {
