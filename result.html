@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kartu hasil permainan FRAMEQUIZ.">
+    <title>FRAMEQUIZ | Kartu Hasil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">FRAME<span>QUIZ</span></a>
+        <nav class="navigation">
+            <a href="index.html">Beranda</a>
+            <a href="quiz.html">Mulai Kuis</a>
+            <a href="library.html">Koleksi Film</a>
+            <a href="reveal.html">Cara Bermain</a>
+        </nav>
+        <button class="theme-button" id="theme-button" type="button">Ganti Tema</button>
+    </header>
+
+    <main class="page-main">
+        <section class="page-heading">
+            <p class="eyebrow">KARTU SKOR PEMAIN</p>
+            <h1>Hasil <span>permainan!</span></h1>
+            <p>Ini dia hasil petualangan filmmu bareng Poppy.</p>
+        </section>
+        <section class="result-card">
+            <p class="eyebrow">SKOR FRAMEQUIZ</p>
+            <div class="result-score"><strong id="result-score-value">--</strong><span> / 100</span></div>
+            <h2 id="result-heading">Memuat hasil...</h2>
+            <p id="result-message">Poppy lagi menghitung skor kamu.</p>
+            <div class="result-stats">
+                <div><strong id="result-correct">--</strong><span>BENAR</span></div>
+                <div><strong id="result-wrong">--</strong><span>KURANG TEPAT</span></div>
+            </div>
+            <p class="result-date" id="result-date"></p>
+            <p class="result-poppy" id="result-poppy">🍿</p>
+            <a class="button-link" href="quiz.html">MAIN LAGI <span>↻</span></a>
+            <a class="result-secondary-link" href="library.html">Lihat koleksi film →</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>FRAMEQUIZ · Satu dialog. Satu film.</p>
+        <p>Kelompok 5 · Teknologi Informasi · Produksi Media</p>
+    </footer>
+    <script src="theme.js"></script>
+    <script src="result.js"></script>
+</body>
+</html>

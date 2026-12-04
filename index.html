@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FRAMEQUIZ - Tebak film dari dialog ikoniknya.">
+    <title>FRAMEQUIZ | Beranda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">FRAME<span>QUIZ</span></a>
+        <nav class="navigation">
+            <a href="index.html">Beranda</a>
+            <a href="quiz.html">Mulai Kuis</a>
+            <a href="library.html">Koleksi Film</a>
+            <a href="reveal.html">Cara Bermain</a>
+        </nav>
+        <button class="theme-button" id="theme-button" type="button">Ganti tema</button>
+    </header>
+
+    <main>
+        <div class="curtain-scene" id="curtain-scene" aria-label="Cinema curtains opening">
+            <div class="curtain curtain-left"></div>
+            <div class="curtain curtain-right"></div>
+            <div class="curtain-ticket">
+                <span>SEDANG TAYANG</span>
+                <strong>FRAMEQUIZ</strong>
+                <small>SELAMAT DATANG DI BIOSKOP KECIL KITA</small>
+                <div class="curtain-poppy-wrap"><div class="mascot-chat curtain-poppy-chat" id="curtain-poppy-chat"><strong>Poppy:</strong> Hai! Aku Poppy. Klik aku, yuk! 🍿</div><button class="popcorn-mascot mascot-clickable curtain-poppy" id="curtain-poppy" type="button" aria-label="Klik Poppy untuk memulai perkenalan"><div class="mascot-kernels"><i></i><i></i><i></i><i></i><i></i></div><div class="mascot-face"><span class="mascot-eye"></span><span class="mascot-eye"></span><b>⌣</b></div><div class="mascot-cup"><span>POPPY</span></div><div class="mascot-arm arm-left"></div><div class="mascot-arm arm-right"></div></button></div>
+            </div>
+        </div>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">TANTANGAN TEBAK DIALOG FILM</p>
+                <h1>SATU DIALOG.<br><span>SATU FILM.</span></h1>
+                <p class="hero-description">
+                    Satu dialog ikonik bisa langsung mengingatkanmu pada sebuah film.
+                    Bisa tebak judulnya sebelum jawabannya terungkap?
+                </p>
+                <a class="button-link" href="quiz.html">MULAI KUIS <span>↗</span></a>
+            </div>
+            <div class="hero-poppy-stage" aria-label="Poppy, pemandu FRAMEQUIZ">
+                <div class="mascot-chat hero-poppy-chat" id="home-poppy-chat"><strong>Poppy:</strong> Haiii! Aku Poppy! Klik aku, yuk. Aku bakal nemenin kamu dari awal sampai akhir kuis! 🍿</div>
+                <button class="popcorn-mascot mascot-clickable hero-poppy" id="home-poppy" type="button" aria-label="Klik Poppy untuk ngobrol dan mengenal cara bermain">
+                    <div class="mascot-kernels"><i></i><i></i><i></i><i></i><i></i></div>
+                    <div class="mascot-face"><span class="mascot-eye"></span><span class="mascot-eye"></span><b>⌣</b></div>
+                    <div class="mascot-cup"><span>POPPY</span></div>
+                    <div class="mascot-arm arm-left"></div><div class="mascot-arm arm-right"></div>
+                </button>
+                <span class="poppy-stage-caption">KLIK AKU, YUK! · PANDUAN BIOSKOPMU</span>
+                <span class="poppy-doodle poppy-doodle-one">✦</span><span class="poppy-doodle poppy-doodle-two">🍿</span><span class="poppy-doodle poppy-doodle-three">🎟️</span>
+            </div>
+        </section>
+
+        <section class="intro-grid">
+            <div>
+                <p class="eyebrow">TENTANG PERMAINAN</p>
+                <h2>Kenali dialognya.<br>Ingat filmnya.</h2>
+            </div>
+            <p>
+                FRAMEQUIZ adalah permainan tebak film dari dialog ikonik. Baca dialognya, pilih satu dari empat judul, gunakan petunjuk kalau perlu, lalu lihat jawaban yang benar. Ada sepuluh pertanyaan dari film Indonesia dan internasional.
+            </p>
+        </section>
+
+        <section class="stats-row">
+            <div><strong>10</strong><span>PERTANYAAN</span></div>
+            <div><strong>04</strong><span>PILIHAN JAWABAN</span></div>
+            <div><strong>100</strong><span>SKOR MAKSIMAL</span></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>FRAMEQUIZ · Satu dialog. Satu film.</p>
+        <p>Kelompok 5 · Teknologi Informasi · Produksi Media</p>
+    </footer>
+    <script src="theme.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FRAMEQUIZ - Tebak film dari dialog ikoniknya.">
+    <title>FRAMEQUIZ | Koleksi Film</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">FRAME<span>QUIZ</span></a>
+        <nav class="navigation">
+            <a href="index.html">Beranda</a>
+            <a href="quiz.html">Mulai Kuis</a>
+            <a href="library.html">Koleksi Film</a>
+            <a href="reveal.html">Cara Bermain</a>
+        </nav>
+        <button class="theme-button" id="theme-button" type="button">Ganti Tema</button>
+    </header>
+
+    <main class="page-main">
+        <section class="page-heading">
+            <p class="eyebrow">RAK FILM</p>
+            <h1>Koleksi <span>film.</span></h1>
+            <p>Deretan film yang hadir dalam tantangan dialog FRAMEQUIZ.</p>
+        </section>
+
+        <section class="library-tools">
+            <label for="movie-search">Cari judul film</label>
+            <input id="movie-search" type="text" placeholder="Ketik judul film...">
+            <p id="library-count">10 film dalam koleksi ini</p>
+        </section>
+
+        <section class="movie-grid" id="movie-list"></section>
+    </main>
+
+    <footer class="site-footer">
+        <p>FRAMEQUIZ · Satu dialog. Satu film.</p>
+        <p>Kelompok 5 · Teknologi Informasi · Produksi Media</p>
+    </footer>
+    <script src="theme.js"></script>
+    <script src="questions.js"></script>
+    <script src="library.js"></script>
+</body>
+</html>

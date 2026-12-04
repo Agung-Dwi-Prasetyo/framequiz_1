@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FRAMEQUIZ - Tebak film dari dialog ikoniknya.">
+    <title>FRAMEQUIZ | Kuis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">FRAME<span>QUIZ</span></a>
+        <nav class="navigation">
+            <a href="index.html">Beranda</a>
+            <a href="quiz.html">Mulai Kuis</a>
+            <a href="library.html">Koleksi Film</a>
+            <a href="reveal.html">Cara Bermain</a>
+        </nav>
+        <button class="theme-button" id="theme-button" type="button">Ganti Tema</button>
+    </header>
+
+    <main class="page-main">
+        <section class="page-heading">
+            <p class="eyebrow">SEDANG DIPUTAR · LAYAR 01</p>
+            <h1>Tebak <span>filmnya!</span></h1>
+            <p>Kenali dialog ikoniknya sebelum hitung mundur 20 detik berakhir. Siap menguji ingatan filmmu?</p>
+        </section>
+
+        <section class="mascot-stage" aria-label="Poppy si maskot popcorn">
+            <div class="mascot-chat" id="mascot-chat"><strong>Poppy:</strong> Haiii! Aku Poppy 🍿. Klik aku kalau butuh arahan, ya! Aku bakal nemenin kamu sampai kuis selesai.</div>
+            <button class="popcorn-mascot mascot-clickable" id="popcorn-mascot" type="button" aria-label="Klik Poppy untuk mendengar petunjuk">
+                <div class="mascot-kernels"><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="mascot-face"><span class="mascot-eye"></span><span class="mascot-eye"></span><b>⌣</b></div>
+                <div class="mascot-cup"><span>POPPY</span></div>
+                <div class="mascot-arm arm-left"></div><div class="mascot-arm arm-right"></div>
+            </button>
+            <div class="popcorn-burst" id="popcorn-burst" aria-hidden="true"></div>
+            <p class="mascot-caption">KLIK AKU, AKU PUNYA CERITA!</p>
+        </section>
+
+        <section class="quiz-instructions" id="quiz-instructions" aria-labelledby="instruction-title">
+            <div class="instruction-label">SEBELUM LAMPU KUIS DINYALAKAN</div>
+            <h2 id="instruction-title">Kenalan dulu sama cara mainnya!</h2>
+            <p class="instruction-intro">Tenang, timer belum jalan. Dengerin Poppy dulu sampai selesai, ya.</p>
+            <div class="instruction-progress" aria-live="polite"><span id="instruction-step">PETUNJUK 1 DARI 6</span><span class="instruction-dots" id="instruction-dots">● ○ ○ ○ ○ ○</span></div>
+            <div class="instruction-dialogue" id="instruction-dialogue" aria-live="polite">Haiii! Aku Poppy, teman nonton sekaligus pemandu kuis kamu. Klik tombol di bawah buat lanjut, ya!</div>
+            <button class="primary-button" id="instruction-next" type="button">Lanjut, Poppy! →</button>
+            <p class="instruction-note">Soal dan hitung mundur baru dimulai setelah kamu siap.</p>
+        </section>
+
+        <section class="quiz-panel" id="quiz-panel" hidden>
+            <div class="quiz-topline">
+                <p id="question-number">PERTANYAAN 01 / 10</p>
+                <p id="score-label">SKOR: 0</p>
+            </div>
+            <div class="timer-wrap">
+                <div class="timer-copy"><span>WAKTU TERSISA</span><strong id="timer-number">10</strong></div>
+                <div class="timer-track"><div class="timer-fill" id="timer-fill"></div></div>
+            </div>
+            <div class="progress-track">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+
+            <div class="dialogue-card">
+                <p class="eyebrow">DIALOG IKONIK</p>
+                <h2 id="dialogue-text">Memuat dialog...</h2>
+            </div>
+
+            <div class="hint-row">
+                <button class="text-button" id="hint-button" type="button">＋ Buka petunjuk</button>
+                <p id="hint-text" class="hint-text"></p>
+            </div>
+
+            <div class="answer-grid" id="answer-list"></div>
+            <div id="feedback" class="feedback" aria-live="polite"></div>
+            <div id="answer-reveal" class="answer-reveal" hidden aria-live="polite"></div>
+            <button class="primary-button" id="next-button" type="button" disabled>Pertanyaan berikutnya →</button>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>FRAMEQUIZ · Satu dialog. Satu film.</p>
+        <p>Kelompok 5 · Teknologi Informasi · Produksi Media</p>
+    </footer>
+    <script src="theme.js"></script>
+    <script src="questions.js"></script>
+    <script src="quiz.js"></script>
+</body>
+</html>
